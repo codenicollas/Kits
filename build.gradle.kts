@@ -1,11 +1,11 @@
 plugins {
     java
     
-    id("com.gradleup.shadow") version "9.4.2"
+    id("com.gradleup.shadow") version "9.6.1"
 }
 
 group = "com.codenicollas.kits"
-version = "1.1.3"
+version = "1.1.4"
 
 java {
     toolchain {
@@ -23,10 +23,10 @@ repositories {
 }
 
 dependencies {
-    compileOnly("org.spigotmc:spigot-api:26.1.2-R0.1-SNAPSHOT")
+    compileOnly("org.spigotmc:spigot-api:26.4.1-R0.1-SNAPSHOT")
 
-    implementation("com.zaxxer:HikariCP:7.0.2")
-    implementation("org.mariadb.jdbc:mariadb-java-client:3.5.9")
+    implementation("com.zaxxer:HikariCP:7.1.0")
+    implementation("org.mariadb.jdbc:mariadb-java-client:3.5.11")
 }
 
 tasks {
